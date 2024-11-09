@@ -34,5 +34,6 @@ For example, in [Try EarScript online!](https://agecaf.github.io/EarScript/tryon
 the default output `.` prints the current cell's value followed by a comma, 
 the `.2` output prints the current table, and the `.3` output prints a newline; whereas the default input `,` prompts the user to input a number.
 
+----
 [Next: EarScript Code & Tokens](https://github.com/Agecaf/EarScript/wiki/EarScript-Code-&-Tokens)\
 [Back to Wiki Home](https://github.com/Agecaf/EarScript/wiki#getting-started-beginners-guide)
