@@ -104,3 +104,8 @@ $n-$              # Decrease n by 1
   [_n +l +u > ]   # Add cell to the left and up, then move right
 ] .2              # End loop, print table
 ```
+
+----
+[Next: Control Flow](https://github.com/Agecaf/EarScript/wiki/Control-Flow) \
+[Prev: Operators & I/O](https://github.com/Agecaf/EarScript/wiki/Operators-&-I-O) \
+[Back to Wiki Home](https://github.com/Agecaf/EarScript/wiki#getting-started-beginners-guide)
