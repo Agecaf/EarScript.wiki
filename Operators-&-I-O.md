@@ -44,3 +44,7 @@ We can use standard input by using `,`. Let's try making a program that doubles 
 , *2 .
 ```
 
+-------
+[Next: Table Movement & Manipulation](https://github.com/Agecaf/EarScript/wiki/Table-Movement-and-Manipulation) \
+[Prev: EarScript Code & Tokens](https://github.com/Agecaf/EarScript/wiki/EarScript-Code-&-Tokens) \
+[Back to Wiki Home](https://github.com/Agecaf/EarScript/wiki#getting-started-beginners-guide)
