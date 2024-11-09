@@ -158,5 +158,5 @@ This can be used to make function-like behavior.
 If the call stack is empty, `~` ends the program.
 
 ----
-[Prev: Table Movement & Manipulation](https://github.com/Agecaf/EarScript/wiki/Table-Movement-and-Manipulation)
+[Prev: Table Movement & Manipulation](https://github.com/Agecaf/EarScript/wiki/Table-Movement-and-Manipulation) \
 [Back to Wiki Home](https://github.com/Agecaf/EarScript/wiki#getting-started-beginners-guide)
