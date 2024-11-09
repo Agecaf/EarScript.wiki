@@ -69,3 +69,7 @@ like `+other` which adds the value from the table `other` to the current cell.
 - You can use relative references like `+l` to use the values from cells in the same row or column as your current cell.
 
 
+-------
+[Next: Operators & I/O](https://github.com/Agecaf/EarScript/wiki/Operators-&-I-O) \
+[Prev: EarScript Machines](https://github.com/Agecaf/EarScript/wiki/EarScript-Machines)\
+[Back to Wiki Home](https://github.com/Agecaf/EarScript/wiki#getting-started-beginners-guide)
