@@ -2,14 +2,15 @@
 
 This Wiki contains information for EarScript users; both the beginner's guide and the documentation. If instead you wish to create an EarScript compiler or machine, [this is the link to the specification](https://github.com/Agecaf/EarScript/blob/main/specification/specification.md). 
 
-## Getting Started: Beginners Guide
+## Getting Started: Beginner's Guide
 
-(Under construction)
-- EarScript machines.
-- EarScript code and tokens.
-- Operations & I/O.
-- Table movement and manipulation. 
-- Control flow. 
+You can try the examples in the Beginner's Guide in [Try EarScript online!](https://agecaf.github.io/EarScript/tryonline/)
+- [EarScript Machines](https://github.com/Agecaf/EarScript/wiki/EarScript-Machines).
+- [EarScript Code & Tokens](https://github.com/Agecaf/EarScript/wiki/EarScript-Code-&-Tokens).
+- [Operators & I/O](https://github.com/Agecaf/EarScript/wiki/Operators-&-I-O).
+- [Table movement and manipulation](https://github.com/Agecaf/EarScript/wiki/Table-Movement-and-Manipulation). 
+- [Control Flow](https://github.com/Agecaf/EarScript/wiki/Control-Flow). 
+
 
 ## Documentation
 
@@ -27,6 +28,7 @@ This Wiki contains information for EarScript users; both the beginner's guide an
   - Conditional delimiters
   - Loop delimiters
   - Switch delimiters
+
 
 ## Implementations
 
